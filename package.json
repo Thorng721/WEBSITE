@@ -1,0 +1,19 @@
+{
+  "name": "simple-static-blog",
+  "version": "0.1.0",
+  "description": "A minimal static blog generated from Markdown",
+  "scripts": {
+    "build": "node build.js",
+    "start": "npx live-server dist --port=8080"
+  },
+  "dependencies": {
+    "marked": "^5.1.2"
+  },
+  "devDependencies": {
+    "live-server": "^1.2.1"
+  },
+  "main": "build.js",
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
